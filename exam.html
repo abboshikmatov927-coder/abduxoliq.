@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Addition Calculator</h2>
+
+<form onsubmit="calculate(event)">
+
+    
+    <input type="text" id="num1">
+
+    <br><br>
+
+    
+    <input type="text" id="num2">
+
+    <br><br>
+
+    <button type="submit">Calculate</button>
+
+</form>
+
+<p id="result"></p>
+
+<script>
+
+function calculate(event) {
+
+    event.preventDefault();
+
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    let sum = a + b;
+
+    document.getElementById("result").innerHTML = sum;
+
+}
+
+</script>
+
+</body>
+</html>
